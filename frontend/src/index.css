@@ -1,0 +1,33 @@
+
+/* frontend/src/index.css */
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* --- Add these styles for the background --- */
+
+  /* Replace with your chosen image URL */
+  background-image: url('https://www.shutterstock.com/image-photo/smart-inventory-management-system-conceptmanager-600nw-2122685987.jpg');
+  /* Make the image cover the entire screen */
+  background-size: cover;
+  
+  /* Center the image */
+  background-position: center;
+  
+  /* Fix the background image so it doesn't scroll with content */
+  background-attachment: fixed;
+  
+  /* Add a semi-transparent dark overlay to make text readable */
+  background-color: rgba(0, 0, 0, 0.5);
+  background-blend-mode: overlay;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
